@@ -6,7 +6,7 @@ function Chatbox() {
 
 
     return (
-        <div className="z-10 mt-20 bg-black rounded-4xl p-4 w-[700px]">
+        <div className="z-10 mt-20 bg-black opacity-90 backdrop-blur-2xl bg-white/20 rounded-4xl p-4 w-[700px]">
             <div className="text-white">
             <TypewriterPlaceholder/>
          </div>

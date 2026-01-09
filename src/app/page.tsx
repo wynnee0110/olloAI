@@ -16,9 +16,7 @@ export default function Home() {
       <span>
         <p className="text-2xl text-white">What do you want to do today?</p>
       </span>
-      
         <Chatbox/>
-      
       <RetroGrid />
     </div>
     </div>
